@@ -1,0 +1,91 @@
+year,event_name,event_slug,race_id,round,circuit_id
+2022,Abu Dhabi Grand Prix,abu_dhabi_grand_prix,2022_abu_dhabi_grand_prix,22,yas_marina
+2022,Australian Grand Prix,australian_grand_prix,2022_australian_grand_prix,3,albert_park
+2022,Austrian Grand Prix,austrian_grand_prix,2022_austrian_grand_prix,11,red_bull_ring
+2022,Azerbaijan Grand Prix,azerbaijan_grand_prix,2022_azerbaijan_grand_prix,8,baku
+2022,Bahrain Grand Prix,bahrain_grand_prix,2022_bahrain_grand_prix,1,bahrain
+2022,Belgian Grand Prix,belgian_grand_prix,2022_belgian_grand_prix,14,spa
+2022,British Grand Prix,british_grand_prix,2022_british_grand_prix,10,silverstone
+2022,Canadian Grand Prix,canadian_grand_prix,2022_canadian_grand_prix,9,villeneuve
+2022,Dutch Grand Prix,dutch_grand_prix,2022_dutch_grand_prix,15,zandvoort
+2022,Emilia Romagna Grand Prix,emilia_romagna_grand_prix,2022_emilia_romagna_grand_prix,4,imola
+2022,French Grand Prix,french_grand_prix,2022_french_grand_prix,12,ricard
+2022,Hungarian Grand Prix,hungarian_grand_prix,2022_hungarian_grand_prix,13,hungaroring
+2022,Italian Grand Prix,italian_grand_prix,2022_italian_grand_prix,16,monza
+2022,Japanese Grand Prix,japanese_grand_prix,2022_japanese_grand_prix,18,suzuka
+2022,Mexico City Grand Prix,mexico_city_grand_prix,2022_mexico_city_grand_prix,20,rodriguez
+2022,Miami Grand Prix,miami_grand_prix,2022_miami_grand_prix,5,miami
+2022,Monaco Grand Prix,monaco_grand_prix,2022_monaco_grand_prix,7,monaco
+2022,São Paulo Grand Prix,sao_paulo_grand_prix,2022_sao_paulo_grand_prix,21,interlagos
+2022,Saudi Arabian Grand Prix,saudi_arabian_grand_prix,2022_saudi_arabian_grand_prix,2,jeddah
+2022,Singapore Grand Prix,singapore_grand_prix,2022_singapore_grand_prix,17,marina_bay
+2022,Spanish Grand Prix,spanish_grand_prix,2022_spanish_grand_prix,6,catalunya
+2022,United States Grand Prix,united_states_grand_prix,2022_united_states_grand_prix,19,americas
+2023,Abu Dhabi Grand Prix,abu_dhabi_grand_prix,2023_abu_dhabi_grand_prix,22,yas_marina
+2023,Australian Grand Prix,australian_grand_prix,2023_australian_grand_prix,3,albert_park
+2023,Austrian Grand Prix,austrian_grand_prix,2023_austrian_grand_prix,9,red_bull_ring
+2023,Azerbaijan Grand Prix,azerbaijan_grand_prix,2023_azerbaijan_grand_prix,4,baku
+2023,Bahrain Grand Prix,bahrain_grand_prix,2023_bahrain_grand_prix,1,bahrain
+2023,Belgian Grand Prix,belgian_grand_prix,2023_belgian_grand_prix,12,spa
+2023,British Grand Prix,british_grand_prix,2023_british_grand_prix,10,silverstone
+2023,Canadian Grand Prix,canadian_grand_prix,2023_canadian_grand_prix,8,villeneuve
+2023,Dutch Grand Prix,dutch_grand_prix,2023_dutch_grand_prix,13,zandvoort
+2023,Hungarian Grand Prix,hungarian_grand_prix,2023_hungarian_grand_prix,11,hungaroring
+2023,Italian Grand Prix,italian_grand_prix,2023_italian_grand_prix,14,monza
+2023,Japanese Grand Prix,japanese_grand_prix,2023_japanese_grand_prix,16,suzuka
+2023,Las Vegas Grand Prix,las_vegas_grand_prix,2023_las_vegas_grand_prix,21,vegas
+2023,Mexico City Grand Prix,mexico_city_grand_prix,2023_mexico_city_grand_prix,19,rodriguez
+2023,Monaco Grand Prix,monaco_grand_prix,2023_monaco_grand_prix,6,monaco
+2023,Qatar Grand Prix,qatar_grand_prix,2023_qatar_grand_prix,17,losail
+2023,São Paulo Grand Prix,sao_paulo_grand_prix,2023_sao_paulo_grand_prix,20,interlagos
+2023,Saudi Arabian Grand Prix,saudi_arabian_grand_prix,2023_saudi_arabian_grand_prix,2,jeddah
+2023,Singapore Grand Prix,singapore_grand_prix,2023_singapore_grand_prix,15,marina_bay
+2023,Spanish Grand Prix,spanish_grand_prix,2023_spanish_grand_prix,7,catalunya
+2023,United States Grand Prix,united_states_grand_prix,2023_united_states_grand_prix,18,americas
+2024,Abu Dhabi Grand Prix,abu_dhabi_grand_prix,2024_abu_dhabi_grand_prix,24,yas_marina
+2024,Australian Grand Prix,australian_grand_prix,2024_australian_grand_prix,3,albert_park
+2024,Austrian Grand Prix,austrian_grand_prix,2024_austrian_grand_prix,11,red_bull_ring
+2024,Azerbaijan Grand Prix,azerbaijan_grand_prix,2024_azerbaijan_grand_prix,17,baku
+2024,Bahrain Grand Prix,bahrain_grand_prix,2024_bahrain_grand_prix,1,bahrain
+2024,Belgian Grand Prix,belgian_grand_prix,2024_belgian_grand_prix,14,spa
+2024,British Grand Prix,british_grand_prix,2024_british_grand_prix,12,silverstone
+2024,Canadian Grand Prix,canadian_grand_prix,2024_canadian_grand_prix,9,villeneuve
+2024,Chinese Grand Prix,chinese_grand_prix,2024_chinese_grand_prix,5,shanghai
+2024,Dutch Grand Prix,dutch_grand_prix,2024_dutch_grand_prix,15,zandvoort
+2024,Emilia Romagna Grand Prix,emilia_romagna_grand_prix,2024_emilia_romagna_grand_prix,7,imola
+2024,Hungarian Grand Prix,hungarian_grand_prix,2024_hungarian_grand_prix,13,hungaroring
+2024,Italian Grand Prix,italian_grand_prix,2024_italian_grand_prix,16,monza
+2024,Japanese Grand Prix,japanese_grand_prix,2024_japanese_grand_prix,4,suzuka
+2024,Las Vegas Grand Prix,las_vegas_grand_prix,2024_las_vegas_grand_prix,22,vegas
+2024,Mexico City Grand Prix,mexico_city_grand_prix,2024_mexico_city_grand_prix,20,rodriguez
+2024,Miami Grand Prix,miami_grand_prix,2024_miami_grand_prix,6,miami
+2024,Monaco Grand Prix,monaco_grand_prix,2024_monaco_grand_prix,8,monaco
+2024,Qatar Grand Prix,qatar_grand_prix,2024_qatar_grand_prix,23,losail
+2024,São Paulo Grand Prix,sao_paulo_grand_prix,2024_sao_paulo_grand_prix,21,interlagos
+2024,Saudi Arabian Grand Prix,saudi_arabian_grand_prix,2024_saudi_arabian_grand_prix,2,jeddah
+2024,Singapore Grand Prix,singapore_grand_prix,2024_singapore_grand_prix,18,marina_bay
+2024,Spanish Grand Prix,spanish_grand_prix,2024_spanish_grand_prix,10,catalunya
+2024,United States Grand Prix,united_states_grand_prix,2024_united_states_grand_prix,19,americas
+2025,Abu Dhabi Grand Prix,abu_dhabi_grand_prix,2025_abu_dhabi_grand_prix,24,yas_marina
+2025,Australian Grand Prix,australian_grand_prix,2025_australian_grand_prix,1,albert_park
+2025,Austrian Grand Prix,austrian_grand_prix,2025_austrian_grand_prix,11,red_bull_ring
+2025,Azerbaijan Grand Prix,azerbaijan_grand_prix,2025_azerbaijan_grand_prix,17,baku
+2025,Bahrain Grand Prix,bahrain_grand_prix,2025_bahrain_grand_prix,4,bahrain
+2025,Belgian Grand Prix,belgian_grand_prix,2025_belgian_grand_prix,13,spa
+2025,British Grand Prix,british_grand_prix,2025_british_grand_prix,12,silverstone
+2025,Canadian Grand Prix,canadian_grand_prix,2025_canadian_grand_prix,10,villeneuve
+2025,Chinese Grand Prix,chinese_grand_prix,2025_chinese_grand_prix,2,shanghai
+2025,Dutch Grand Prix,dutch_grand_prix,2025_dutch_grand_prix,15,zandvoort
+2025,Emilia Romagna Grand Prix,emilia_romagna_grand_prix,2025_emilia_romagna_grand_prix,7,imola
+2025,Hungarian Grand Prix,hungarian_grand_prix,2025_hungarian_grand_prix,14,hungaroring
+2025,Italian Grand Prix,italian_grand_prix,2025_italian_grand_prix,16,monza
+2025,Japanese Grand Prix,japanese_grand_prix,2025_japanese_grand_prix,3,suzuka
+2025,Las Vegas Grand Prix,las_vegas_grand_prix,2025_las_vegas_grand_prix,22,vegas
+2025,Mexico City Grand Prix,mexico_city_grand_prix,2025_mexico_city_grand_prix,20,rodriguez
+2025,Miami Grand Prix,miami_grand_prix,2025_miami_grand_prix,6,miami
+2025,Monaco Grand Prix,monaco_grand_prix,2025_monaco_grand_prix,8,monaco
+2025,Qatar Grand Prix,qatar_grand_prix,2025_qatar_grand_prix,23,losail
+2025,São Paulo Grand Prix,sao_paulo_grand_prix,2025_sao_paulo_grand_prix,21,interlagos
+2025,Saudi Arabian Grand Prix,saudi_arabian_grand_prix,2025_saudi_arabian_grand_prix,5,jeddah
+2025,Singapore Grand Prix,singapore_grand_prix,2025_singapore_grand_prix,18,marina_bay
+2025,United States Grand Prix,united_states_grand_prix,2025_united_states_grand_prix,19,americas

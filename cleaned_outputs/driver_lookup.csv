@@ -1,0 +1,90 @@
+year,driver,team,races,laps,driver_id,driver_name
+2022,ALB,Williams,19,915,albon,Alexander Albon
+2022,ALO,Alpine,22,938,alonso,Fernando Alonso
+2022,BOT,Alfa Romeo,21,961,bottas,Valtteri Bottas
+2022,DEV,Williams,1,42,de_vries,Nyck de Vries
+2022,GAS,AlphaTauri,22,1030,gasly,Pierre Gasly
+2022,HAM,Mercedes,21,1043,hamilton,Lewis Hamilton
+2022,HUL,Aston Martin,2,85,hulkenberg,Nico Hülkenberg
+2022,LAT,Williams,22,956,latifi,Nicholas Latifi
+2022,LEC,Ferrari,22,980,leclerc,Charles Leclerc
+2022,MAG,Haas F1 Team,21,954,kevin_magnussen,Kevin Magnussen
+2022,MSC,Haas F1 Team,21,946,mick_schumacher,Mick Schumacher
+2022,NOR,McLaren,22,1051,norris,Lando Norris
+2022,OCO,Alpine,22,1052,ocon,Esteban Ocon
+2022,PER,Red Bull Racing,22,977,perez,Sergio Pérez
+2022,RIC,McLaren,21,1008,ricciardo,Daniel Ricciardo
+2022,RUS,Mercedes,21,1034,russell,George Russell
+2022,SAI,Ferrari,18,865,sainz,Carlos Sainz
+2022,STR,Aston Martin,22,1029,stroll,Lance Stroll
+2022,TSU,AlphaTauri,21,913,tsunoda,Yuki Tsunoda
+2022,VER,Red Bull Racing,22,1049,max_verstappen,Max Verstappen
+2022,VET,Aston Martin,20,931,vettel,Sebastian Vettel
+2022,ZHO,Alfa Romeo,21,880,zhou,Guanyu Zhou
+2023,ALB,Williams,20,955,albon,Alexander Albon
+2023,ALO,Aston Martin,21,1080,alonso,Fernando Alonso
+2023,BOT,Alfa Romeo,21,1013,bottas,Valtteri Bottas
+2023,DEV,AlphaTauri,9,439,de_vries,Nyck de Vries
+2023,GAS,Alpine,20,1027,gasly,Pierre Gasly
+2023,HAM,Mercedes,20,1061,hamilton,Lewis Hamilton
+2023,HUL,Haas F1 Team,21,1027,hulkenberg,Nico Hülkenberg
+2023,LAW,AlphaTauri,5,244,lawson,Liam Lawson
+2023,LEC,Ferrari,19,961,leclerc,Charles Leclerc
+2023,MAG,Haas F1 Team,20,973,kevin_magnussen,Kevin Magnussen
+2023,NOR,McLaren,20,1057,norris,Lando Norris
+2023,OCO,Alpine,20,910,ocon,Esteban Ocon
+2023,PER,Red Bull Racing,20,998,perez,Sergio Pérez
+2023,PIA,McLaren,20,979,piastri,Oscar Piastri
+2023,RIC,AlphaTauri,7,371,ricciardo,Daniel Ricciardo
+2023,RUS,Mercedes,21,1051,russell,George Russell
+2023,SAI,Ferrari,20,1041,sainz,Carlos Sainz
+2023,SAR,Williams,21,942,sargeant,Logan Sargeant
+2023,STR,Aston Martin,20,960,stroll,Lance Stroll
+2023,TSU,AlphaTauri,19,989,tsunoda,Yuki Tsunoda
+2023,VER,Red Bull Racing,21,1107,max_verstappen,Max Verstappen
+2023,ZHO,Alfa Romeo,21,1020,zhou,Guanyu Zhou
+2024,ALB,Williams,21,1006,albon,Alexander Albon
+2024,ALO,Aston Martin,24,1218,alonso,Fernando Alonso
+2024,BEA,Ferrari / Haas F1 Team,3,150,bearman,Oliver Bearman
+2024,BOT,Kick Sauber,24,1204,bottas,Valtteri Bottas
+2024,COL,Williams,8,356,colapinto,Franco Colapinto
+2024,DOO,Alpine,1,52,doohan,Jack Doohan
+2024,GAS,Alpine,22,1113,gasly,Pierre Gasly
+2024,HAM,Mercedes,23,1191,hamilton,Lewis Hamilton
+2024,HUL,Haas F1 Team,23,1145,hulkenberg,Nico Hülkenberg
+2024,LAW,RB,6,302,lawson,Liam Lawson
+2024,LEC,Ferrari,24,1259,leclerc,Charles Leclerc
+2024,MAG,Haas F1 Team,21,1092,kevin_magnussen,Kevin Magnussen
+2024,NOR,McLaren,24,1280,norris,Lando Norris
+2024,OCO,Alpine,21,1096,ocon,Esteban Ocon
+2024,PER,Red Bull Racing,22,1113,perez,Sergio Pérez
+2024,PIA,McLaren,24,1285,piastri,Oscar Piastri
+2024,RIC,RB,17,894,ricciardo,Daniel Ricciardo
+2024,RUS,Mercedes,24,1264,russell,George Russell
+2024,SAI,Ferrari,23,1204,sainz,Carlos Sainz
+2024,SAR,Williams,14,691,sargeant,Logan Sargeant
+2024,STR,Aston Martin,23,1117,stroll,Lance Stroll
+2024,TSU,RB,23,1110,tsunoda,Yuki Tsunoda
+2024,VER,Red Bull Racing,24,1238,max_verstappen,Max Verstappen
+2024,ZHO,Kick Sauber,24,1177,zhou,Guanyu Zhou
+2025,ALB,Williams,23,1102,albon,Alexander Albon
+2025,ALO,Aston Martin,23,1024,alonso,Fernando Alonso
+2025,ANT,Mercedes,22,1086,antonelli,Andrea Kimi Antonelli
+2025,BEA,Haas F1 Team,23,1128,bearman,Oliver Bearman
+2025,BOR,Kick Sauber,20,1018,bortoleto,Gabriel Bortoleto
+2025,COL,Alpine,16,863,colapinto,Franco Colapinto
+2025,DOO,Alpine,4,195,doohan,Jack Doohan
+2025,GAS,Alpine,22,1074,gasly,Pierre Gasly
+2025,HAD,Racing Bulls,22,1122,hadjar,Isack Hadjar
+2025,HAM,Ferrari,23,1121,hamilton,Lewis Hamilton
+2025,HUL,Kick Sauber,22,1040,hulkenberg,Nico Hülkenberg
+2025,LAW,Racing Bulls / Red Bull Racing,22,1058,lawson,Liam Lawson
+2025,LEC,Ferrari,22,1123,leclerc,Charles Leclerc
+2025,NOR,McLaren,23,1191,norris,Lando Norris
+2025,OCO,Haas F1 Team,23,1170,ocon,Esteban Ocon
+2025,PIA,McLaren,22,1146,piastri,Oscar Piastri
+2025,RUS,Mercedes,23,1171,russell,George Russell
+2025,SAI,Williams,21,1021,sainz,Carlos Sainz
+2025,STR,Aston Martin,22,1128,stroll,Lance Stroll
+2025,TSU,Racing Bulls / Red Bull Racing,22,1140,tsunoda,Yuki Tsunoda
+2025,VER,Red Bull Racing,22,1132,max_verstappen,Max Verstappen

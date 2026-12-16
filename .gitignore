@@ -1,0 +1,8 @@
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+Thumbs.db
+
+# full raw Mendeley download is too big for GitHub
+Multi-Season Formula 1 Lap Dataset with Race-Contr/
+cleaned_outputs/f1_laps_clean.csv

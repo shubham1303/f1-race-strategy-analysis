@@ -1,0 +1,106 @@
+year,driver,team,races,laps,driver_id,driver_name,_merge
+2022,ALB,Williams,19.0,915.0,albon,Alexander Albon,matched
+2022,ALO,Alpine,22.0,938.0,alonso,Fernando Alonso,matched
+2022,BOT,Alfa Romeo,21.0,961.0,bottas,Valtteri Bottas,matched
+2022,DEV,Williams,1.0,42.0,de_vries,Nyck de Vries,matched
+2022,GAS,AlphaTauri,22.0,1030.0,gasly,Pierre Gasly,matched
+2022,HAM,Mercedes,21.0,1043.0,hamilton,Lewis Hamilton,matched
+2022,HUL,Aston Martin,2.0,85.0,hulkenberg,Nico Hülkenberg,matched
+2022,LAT,Williams,22.0,956.0,latifi,Nicholas Latifi,matched
+2022,LEC,Ferrari,22.0,980.0,leclerc,Charles Leclerc,matched
+2022,MAG,Haas F1 Team,21.0,954.0,kevin_magnussen,Kevin Magnussen,matched
+2022,MSC,Haas F1 Team,21.0,946.0,mick_schumacher,Mick Schumacher,matched
+2022,NOR,McLaren,22.0,1051.0,norris,Lando Norris,matched
+2022,OCO,Alpine,22.0,1052.0,ocon,Esteban Ocon,matched
+2022,PER,Red Bull Racing,22.0,977.0,perez,Sergio Pérez,matched
+2022,RIC,McLaren,21.0,1008.0,ricciardo,Daniel Ricciardo,matched
+2022,RUS,Mercedes,21.0,1034.0,russell,George Russell,matched
+2022,SAI,Ferrari,18.0,865.0,sainz,Carlos Sainz,matched
+2022,STR,Aston Martin,22.0,1029.0,stroll,Lance Stroll,matched
+2022,TSU,AlphaTauri,21.0,913.0,tsunoda,Yuki Tsunoda,matched
+2022,VER,Red Bull Racing,22.0,1049.0,max_verstappen,Max Verstappen,matched
+2022,VET,Aston Martin,20.0,931.0,vettel,Sebastian Vettel,matched
+2022,ZHO,Alfa Romeo,21.0,880.0,zhou,Guanyu Zhou,matched
+2023,ALB,Williams,20.0,955.0,albon,Alexander Albon,matched
+2023,ALO,Aston Martin,21.0,1080.0,alonso,Fernando Alonso,matched
+2023,BOT,Alfa Romeo,21.0,1013.0,bottas,Valtteri Bottas,matched
+2023,DEV,AlphaTauri,9.0,439.0,de_vries,Nyck de Vries,matched
+2023,GAS,Alpine,20.0,1027.0,gasly,Pierre Gasly,matched
+2023,HAM,Mercedes,20.0,1061.0,hamilton,Lewis Hamilton,matched
+2023,HUL,Haas F1 Team,21.0,1027.0,hulkenberg,Nico Hülkenberg,matched
+2023,LAW,AlphaTauri,5.0,244.0,lawson,Liam Lawson,matched
+2023,LEC,Ferrari,19.0,961.0,leclerc,Charles Leclerc,matched
+2023,MAG,Haas F1 Team,20.0,973.0,kevin_magnussen,Kevin Magnussen,matched
+2023,NOR,McLaren,20.0,1057.0,norris,Lando Norris,matched
+2023,OCO,Alpine,20.0,910.0,ocon,Esteban Ocon,matched
+2023,PER,Red Bull Racing,20.0,998.0,perez,Sergio Pérez,matched
+2023,PIA,McLaren,20.0,979.0,piastri,Oscar Piastri,matched
+2023,RIC,AlphaTauri,7.0,371.0,ricciardo,Daniel Ricciardo,matched
+2023,RUS,Mercedes,21.0,1051.0,russell,George Russell,matched
+2023,SAI,Ferrari,20.0,1041.0,sainz,Carlos Sainz,matched
+2023,SAR,Williams,21.0,942.0,sargeant,Logan Sargeant,matched
+2023,STR,Aston Martin,20.0,960.0,stroll,Lance Stroll,matched
+2023,TSU,AlphaTauri,19.0,989.0,tsunoda,Yuki Tsunoda,matched
+2023,VER,Red Bull Racing,21.0,1107.0,max_verstappen,Max Verstappen,matched
+2023,ZHO,Alfa Romeo,21.0,1020.0,zhou,Guanyu Zhou,matched
+2024,ALB,Williams,21.0,1006.0,albon,Alexander Albon,matched
+2024,ALO,Aston Martin,24.0,1218.0,alonso,Fernando Alonso,matched
+2024,ANT,,,,antonelli,Andrea Kimi Antonelli,only in Jolpica
+2024,BEA,Ferrari / Haas F1 Team,3.0,150.0,bearman,Oliver Bearman,matched
+2024,BOT,Kick Sauber,24.0,1204.0,bottas,Valtteri Bottas,matched
+2024,COL,Williams,8.0,356.0,colapinto,Franco Colapinto,matched
+2024,DOO,Alpine,1.0,52.0,doohan,Jack Doohan,matched
+2024,GAS,Alpine,22.0,1113.0,gasly,Pierre Gasly,matched
+2024,HAM,Mercedes,23.0,1191.0,hamilton,Lewis Hamilton,matched
+2024,HUL,Haas F1 Team,23.0,1145.0,hulkenberg,Nico Hülkenberg,matched
+2024,LAW,RB,6.0,302.0,lawson,Liam Lawson,matched
+2024,LEC,Ferrari,24.0,1259.0,leclerc,Charles Leclerc,matched
+2024,MAG,Haas F1 Team,21.0,1092.0,kevin_magnussen,Kevin Magnussen,matched
+2024,NOR,McLaren,24.0,1280.0,norris,Lando Norris,matched
+2024,OCO,Alpine,21.0,1096.0,ocon,Esteban Ocon,matched
+2024,PER,Red Bull Racing,22.0,1113.0,perez,Sergio Pérez,matched
+2024,PIA,McLaren,24.0,1285.0,piastri,Oscar Piastri,matched
+2024,RIC,RB,17.0,894.0,ricciardo,Daniel Ricciardo,matched
+2024,RUS,Mercedes,24.0,1264.0,russell,George Russell,matched
+2024,SAI,Ferrari,23.0,1204.0,sainz,Carlos Sainz,matched
+2024,SAR,Williams,14.0,691.0,sargeant,Logan Sargeant,matched
+2024,STR,Aston Martin,23.0,1117.0,stroll,Lance Stroll,matched
+2024,TSU,RB,23.0,1110.0,tsunoda,Yuki Tsunoda,matched
+2024,VER,Red Bull Racing,24.0,1238.0,max_verstappen,Max Verstappen,matched
+2024,ZHO,Kick Sauber,24.0,1177.0,zhou,Guanyu Zhou,matched
+2025,ALB,Williams,23.0,1102.0,albon,Alexander Albon,matched
+2025,ALO,Aston Martin,23.0,1024.0,alonso,Fernando Alonso,matched
+2025,ANT,Mercedes,22.0,1086.0,antonelli,Andrea Kimi Antonelli,matched
+2025,BEA,Haas F1 Team,23.0,1128.0,bearman,Oliver Bearman,matched
+2025,BOR,Kick Sauber,20.0,1018.0,bortoleto,Gabriel Bortoleto,matched
+2025,COL,Alpine,16.0,863.0,colapinto,Franco Colapinto,matched
+2025,DOO,Alpine,4.0,195.0,doohan,Jack Doohan,matched
+2025,GAS,Alpine,22.0,1074.0,gasly,Pierre Gasly,matched
+2025,HAD,Racing Bulls,22.0,1122.0,hadjar,Isack Hadjar,matched
+2025,HAM,Ferrari,23.0,1121.0,hamilton,Lewis Hamilton,matched
+2025,HIR,,,,ryo_hirakawa,Ryo Hirakawa,only in Jolpica
+2025,HUL,Kick Sauber,22.0,1040.0,hulkenberg,Nico Hülkenberg,matched
+2025,LAW,Racing Bulls / Red Bull Racing,22.0,1058.0,lawson,Liam Lawson,matched
+2025,LEC,Ferrari,22.0,1123.0,leclerc,Charles Leclerc,matched
+2025,LIN,,,,arvid_lindblad,Arvid Lindblad,only in Jolpica
+2025,NOR,McLaren,23.0,1191.0,norris,Lando Norris,matched
+2025,OCO,Haas F1 Team,23.0,1170.0,ocon,Esteban Ocon,matched
+2025,PIA,McLaren,22.0,1146.0,piastri,Oscar Piastri,matched
+2025,RUS,Mercedes,23.0,1171.0,russell,George Russell,matched
+2025,SAI,Williams,21.0,1021.0,sainz,Carlos Sainz,matched
+2025,STR,Aston Martin,22.0,1128.0,stroll,Lance Stroll,matched
+2025,TSU,Racing Bulls / Red Bull Racing,22.0,1140.0,tsunoda,Yuki Tsunoda,matched
+2025,VER,Red Bull Racing,22.0,1132.0,max_verstappen,Max Verstappen,matched
+2025,,,,,paul_aron,Paul Aron,only in Jolpica
+2025,,,,,dino_beganovic,Dino Beganovic,only in Jolpica
+2025,,,,,luke_browning,Luke Browning,only in Jolpica
+2025,,,,,jak_crawford,Jak Crawford,only in Jolpica
+2025,,,,,felipe_drugovich,Felipe Drugovich,only in Jolpica
+2025,,,,,alexander_dunne,Alexander Dunne,only in Jolpica
+2025,,,,,antonio_fuoco,Antonio Fuoco,only in Jolpica
+2025,,,,,ayumu_iwasa,Ayumu Iwasa,only in Jolpica
+2025,,,,,arthur_leclerc,Arthur Leclerc,only in Jolpica
+2025,,,,,victor_martins,Victor Martins,only in Jolpica
+2025,,,,,patricio_o_ward,Patricio O'Ward,only in Jolpica
+2025,,,,,cian_shields,Cian Shields,only in Jolpica
+2025,,,,,frederik_vesti,Frederik Vesti,only in Jolpica
